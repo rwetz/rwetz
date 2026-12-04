@@ -49,7 +49,7 @@ Senior at North Dakota State University studying Computer Science and Artificial
 
 - **Nexis ecosystem:** [nexis-epoch](https://github.com/rwetz/nexis-epoch) (ML research studio), [axon](https://github.com/rwetz/axon) (Python-free ML engine), [nexis-lens](https://github.com/rwetz/nexis-lens) (gesture-driven code viewer), [nexis-design](https://github.com/rwetz/nexis-design)
 - **Machine learning:** [biblelm](https://github.com/rwetz/biblelm) (tiny GPT trained from scratch), [music-genre-cnn](https://github.com/rwetz/music-genre-cnn), [ev-station-ga](https://github.com/rwetz/ev-station-ga)
-- **Tools:** [job-app-finder](https://github.com/rwetz/job-app-finder), [SortForge](https://github.com/rwetz/SortForge), [ascii-art-animator](https://github.com/rwetz/ascii-art-animator)
+- **Tools:** [surge](https://github.com/rwetz/surge) (HTTP load tester that measures latency honestly), [job-app-finder](https://github.com/rwetz/job-app-finder), [SortForge](https://github.com/rwetz/SortForge), [ascii-art-animator](https://github.com/rwetz/ascii-art-animator)
 - **Web:** [personal-website](https://github.com/rwetz/personal-website), [mecha-auto-spa](https://github.com/rwetz/mecha-auto-spa)
 
 Rust · TypeScript · Python · C · React · Tauri · PyTorch
